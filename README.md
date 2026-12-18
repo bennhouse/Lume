@@ -1,5 +1,7 @@
 # Lume - generatore di visual per Mac
 
+**Stato:** Esperimento · fa parte di [Selfmade Utilities](https://github.com/bennhouse)
+
 Visual in tempo reale a **livelli** (non a nodi), con modulazione collegabile a qualsiasi parametro.
 Swift + SwiftUI + Metal, macOS 14 o successivo, pensato per Apple Silicon.
 

@@ -3,3 +3,7 @@ build/
 *.app
 signing/
 .DS_Store
+
+# Internal notes, kept local
+CONTESTO.md
+Effetti Audiovisivi e Controlli TouchDesigner.md
